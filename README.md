@@ -1,116 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:2563EB,100:22D3EE&height=200&section=header&text=Jithma%20Bhathila&fontSize=48&fontColor=FFFFFF&fontAlignY=38" width="100%" alt="Jithma Bhathila" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Jithma Bhathila, @Jithma404. Second-year BSc (Hons) IT undergraduate specialising in AI at SLIIT. Interests: AI, robotics, quantum computing.">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=420&lines=AI+Enthusiast;IT+Undergraduate+at+SLIIT;Robotics+Enthusiast;Future+AI+Engineer" alt="AI Enthusiast, IT Undergraduate at SLIIT, Robotics Enthusiast, Future AI Engineer" />
-
-<a href="https://www.linkedin.com/in/jithma-bhathila-28b64439b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://github.com/Jithma404"><img src="https://img.shields.io/badge/GitHub-Jithma404-0A192F?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/jithma-bhathila-28b64439b/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://github.com/Jithma404"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub"></a>
+<img src="https://komarev.com/ghpvc/?username=Jithma404&style=for-the-badge&color=4c7dff&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
 ## About Me
 
-I'm a second-year BSc (Hons) in Information Technology undergraduate, specializing in Artificial Intelligence, at the Faculty of Computing, Sri Lanka Institute of Information Technology (SLIIT).
+I'm a second-year BSc (Hons) in Information Technology undergraduate, specialising in Artificial Intelligence, at the Faculty of Computing, Sri Lanka Institute of Information Technology (SLIIT). I enjoy problem solving and software development, and my interests are AI, machine learning, robotics and quantum computing.
 
-I enjoy problem solving and software engineering, and I'm curious about how AI, robotics and emerging technologies can turn ideas into useful solutions. My goal is to become an AI engineer.
+## Technical Skills
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,html,css&theme=dark" alt="Python, Java, C, C++, JavaScript, HTML, CSS">
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,mysql&theme=dark" alt="Git, GitHub, VS Code, Arduino, MySQL">
+
+**Fields**<br>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-161b22?style=for-the-badge" alt="Artificial Intelligence"> <img src="https://img.shields.io/badge/Machine_Learning-161b22?style=for-the-badge" alt="Machine Learning"> <img src="https://img.shields.io/badge/Robotics-161b22?style=for-the-badge" alt="Robotics">
+
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Jithma404/calculator"><img src="./assets/calculator.svg" width="410" alt="Calculator: My first Python program: a command-line calculator. Python"></a>
+<a href="https://github.com/Jithma404/Snake-Game"><img src="./assets/snake.svg" width="410" alt="Snake Game: My first game, written in Python. Python"></a>
+<a href="https://github.com/Jithma404/Smart-Vaccum-cleaner"><img src="./assets/vacuum.svg" width="410" alt="Smart Vacuum Cleaner: AutoSweep: website for a smart vacuum cleaner project. HTML"></a>
+<a href="https://github.com/Jithma404/vacubotpro"><img src="./assets/vacubot.svg" width="410" alt="Vacubot Pro: Website for the VacuBot Pro smart vacuum robot. HTML"></a>
+<a href="https://github.com/Jithma404/Smart-Vaccum-cleaner-robot-Arduino-"><img src="./assets/robot.svg" width="410" alt="Vacuum Cleaner Robot: University project: ESP32 Wi-Fi control, obstacle avoidance, line following. Arduino / C++"></a>
+<a href="https://github.com/Jithma404/Medical-Appointment-System"><img src="./assets/medical.svg" width="410" alt="Medical Appointment System: Java object-oriented programming university project. Java"></a>
+
+</div>
+
+## AI & Robotics Interests
+
+```yaml
+artificial_intelligence: how software can learn and reason
+robotics:                sensing, control and automation (ESP32, L298N, ultrasonic, IR, servo, DHT22)
+quantum_computing:       an area I'm curious about and exploring
+```
 
 ## Currently Learning
 
 | Intelligence | Engineering | Frontier |
 | :--- | :--- | :--- |
-| Artificial Intelligence | Python Programming | Robotics |
-| Machine Learning | Advanced Software Development | Quantum Computing |
-
-## Technology Stack
-
-**Programming Languages**<br>
-<img src="https://skillicons.dev/icons?i=py,cpp,js&theme=dark" alt="Python, C++, JavaScript" />
-
-**Web Development**<br>
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript" />
-
-**Tools and Platforms**<br>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,arduino&theme=dark" alt="Git, GitHub, GitHub Actions, Arduino" />
-
-**Hardware and Robotics**<br>
-<img src="https://img.shields.io/badge/ESP32-0A192F?style=for-the-badge&logo=espressif&logoColor=22D3EE" alt="ESP32" />
-<img src="https://img.shields.io/badge/L298N_Motor_Driver-0A192F?style=for-the-badge" alt="L298N motor driver" />
-<img src="https://img.shields.io/badge/Ultrasonic_Sensor-0A192F?style=for-the-badge" alt="Ultrasonic sensor" />
-<img src="https://img.shields.io/badge/IR_Line_Sensors-0A192F?style=for-the-badge" alt="IR line sensors" />
-<img src="https://img.shields.io/badge/Servo_Motor-0A192F?style=for-the-badge" alt="Servo motor" />
-<img src="https://img.shields.io/badge/DHT22-0A192F?style=for-the-badge" alt="DHT22 sensor" />
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jithma404/Smart-Vaccum-cleaner-robot-Arduino-">Smart Vacuum Cleaner Robot</a></h3>
-<p>University project. ESP32 robot code with Wi-Fi control, obstacle avoidance, line following and temperature sensing.</p>
-<code>Arduino</code> <code>C++</code>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jithma404/vacubotpro">VacuBot Pro</a></h3>
-<p>Project website for the VacuBot Pro smart vacuum robot.</p>
-<code>HTML</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jithma404/Smart-Vaccum-cleaner">AutoSweep</a></h3>
-<p>Website for the AutoSweep smart vacuum cleaner group project.</p>
-<code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jithma404/Medical-Appointment-System">Medical Appointment System</a></h3>
-<p>Object-Oriented Programming university project.</p>
-<code>OOP</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jithma404/Snake-Game">Snake Game</a></h3>
-<p>My first Python game, built with the turtle module.</p>
-<code>Python</code>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jithma404/Calculator">Calculator</a></h3>
-<p>A command-line calculator and my first Python program.</p>
-<code>Python</code>
-</td>
-</tr>
-</table>
+| Artificial Intelligence | Python programming | Robotics |
+| Machine Learning | Advanced software development | Quantum computing |
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Jithma404&show_icons=true&hide_border=true&bg_color=0A192F&title_color=22D3EE&text_color=CBD5E1&icon_color=2563EB" height="170" alt="GitHub profile stats (temporarily unavailable if not shown)" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jithma404&layout=compact&hide_border=true&bg_color=0A192F&title_color=22D3EE&text_color=CBD5E1" height="170" alt="Most used languages (temporarily unavailable if not shown)" />
+<img src="https://github-stats-extended.vercel.app/api?username=Jithma404&show_icons=true&icon_color=4c7dff&bg_color=0d1117&title_color=39d0ff&text_color=e6edf3&hide_border=true" height="170" alt="GitHub statistics">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jithma404&layout=compact&bg_color=0d1117&title_color=39d0ff&text_color=e6edf3&hide_border=true" height="170" alt="Most used languages">
 
-<img src="https://streak-stats.demolab.com/?user=Jithma404&hide_border=true&background=0A192F&ring=2563EB&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak stats (temporarily unavailable if not shown)" />
+<img src="https://streak-stats.demolab.com/?user=Jithma404&hide_border=true&background=0d1117&ring=4c7dff&fire=39d0ff&currStreakLabel=a371f7&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" alt="Contribution streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jithma404&bg_color=0A192F&color=CBD5E1&line=2563EB&point=22D3EE&area=true&hide_border=true" width="100%" alt="Contribution graph (temporarily unavailable if not shown)" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jithma404&bg_color=0d1117&color=e6edf3&line=3fb950&point=39d0ff&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
 
-</div>
-
-<details>
-<summary><b>GitHub Trophies</b></summary>
-<br>
-<img src="https://github-profile-trophy.vercel.app/?username=Jithma404&theme=darkhub&no-frame=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies (service temporarily unavailable if not shown)" />
-</details>
-
-If a card does not load, see my activity on [my GitHub profile](https://github.com/Jithma404).
-
-## Beyond Coding
-
-I like following AI research, exploring robotics and automation, and learning about quantum computing and the technologies that could shape the future.
-
-<div align="center">
-
-**Building today, innovating tomorrow. Exploring the possibilities of AI and emerging technologies.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:2563EB,100:0A192F&height=100&section=footer" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Jithma404/Jithma404/output/github-snake-dark.svg" width="100%" alt="Snake animation of my contributions">
 
 </div>
+
+## Connect With Me
+
+Find me on [LinkedIn](https://www.linkedin.com/in/jithma-bhathila-28b64439b/) or follow my work on [GitHub](https://github.com/Jithma404).
